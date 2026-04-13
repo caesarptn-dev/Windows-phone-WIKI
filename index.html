@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rise and Fall of Windows Phone</title>
+    <style>
+        :root {
+            --win-blue: #0078d7;
+            --win-black: #1a1a1a;
+            --win-white: #ffffff;
+            --win-gray: #f2f2f2;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--win-black);
+            background-color: var(--win-white);
+        }
+
+        header {
+            background-color: var(--win-blue);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h1 { font-size: 3rem; margin: 0; font-weight: 300; }
+        h2 { border-left: 5px solid var(--win-blue); padding-left: 1rem; color: var(--win-blue); }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--win-gray);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-bottom: 3px solid #ccc;
+        }
+
+        .card:hover {
+            border-bottom-color: var(--win-blue);
+        }
+
+        .year {
+            font-weight: bold;
+            color: var(--win-blue);
+            font-size: 1.2rem;
+        }
+
+        .metro-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tile {
+            background: var(--win-blue);
+            color: white;
+            padding: 20px;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--win-black);
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Windows Phone</h1>
+        <p>A beautiful failure in the age of apps.</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="birth">
+            <h2>The Birth: A New Hope (2010)</h2>
+            <p>Windows Phone 7 was born out of necessity. Microsoft was losing the mobile war to the iPhone and Android. They scrapped Windows Mobile and built a radical new interface called <strong>"Metro."</strong></p>
+            <div class="metro-grid">
+                <div class="tile">Live Tiles</div>
+                <div class="tile" style="background: #a4c400;">Typography Focused</div>
+                <div class="tile" style="background: #e51400;">Hubs & Integration</div>
+                <div class="tile" style="background: #647687;">Glanceable Info</div>
+            </div>
+        </section>
+
+        <section id="prime">
+            <h2>The Golden Era: The Nokia Alliance</h2>
+            <p>In 2011, Microsoft partnered with Nokia. The Lumia series became the face of the platform, known for incredible cameras and bold, colorful hardware.</p>
+            <div class="timeline">
+                <div class="card">
+                    <span class="year">2012: Windows Phone 8</span>
+                    <p>Switched to the NT kernel, sharing code with Windows 8 desktop. It brought HD screens and multi-core processor support.</p>
+                </div>
+                <div class="card">
+                    <span class="year">2013: Lumia 1020</span>
+                    <p>The peak of hardware—a smartphone with a massive 41-megapixel sensor that still rivals modern phones.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="death">
+            <h2>The Death: The App Gap</h2>
+            <p>Despite the smooth performance and beautiful UI, Windows Phone couldn't overcome the "App Gap." Developers didn't want to build for a third-place OS, and users didn't want a phone without their favorite apps.</p>
+            <div class="timeline">
+                <div class="card">
+                    <span class="year">2014</span>
+                    <p>Microsoft buys Nokia's phone business for $7.2 billion. Internal friction begins.</p>
+                </div>
+                <div class="card">
+                    <span class="year">2015</span>
+                    <p>Windows 10 Mobile launches, attempting to unify PC and Phone apps, but hardware releases slow down.</p>
+                </div>
+                <div class="card">
+                    <span class="year">2017</span>
+                    <p>Joe Belfiore officially announces that Microsoft is no longer focusing on new features or hardware for Windows Phone.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="legacy">
+            <h2>Legacy</h2>
+            <p>While the hardware is gone, the influence of Windows Phone lives on in flat design trends, the "Dark Mode" craze, and Microsoft's current focus on cross-platform services on Android and iOS.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tech History Archive | Built with passion for the tiles.</p>
+    </footer>
+
+</body>
+</html>
